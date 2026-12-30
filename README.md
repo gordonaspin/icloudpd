@@ -232,7 +232,7 @@ On Windows:
 - use `%cd%` instead of `$(pwd)`
 - or full path, e.g. `-v c:/photos/icloud:/data`
 
-Building docker image from this repo and gordonaspin/pyicloud repo image locally:
+Building docker image from this repo locally:
 
 ```bash
 docker build --tag your-repo/icloudpd:latest --progress=plain -f ./Dockerfile.from_repo .
