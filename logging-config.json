@@ -31,7 +31,7 @@
   "handlers": {
     "stderr": {
       "class": "logging.StreamHandler",
-      "level": "INFO",
+      "level": "DEBUG",
       "formatter": "production",
       "stream": "ext://sys.stderr",
       "filters": ["KeywordFilter"]
@@ -40,7 +40,7 @@
       "class": "logging.handlers.RotatingFileHandler",
       "level": "DEBUG",
       "formatter": "thread detailed",
-      "filename": "/var/log/icloudpd.log",
+      "filename": "/var/log/icloudpd/icloudpd.log",
       "maxBytes": 10000000,
       "backupCount": 3,
       "filters": ["KeywordFilter"]
@@ -64,7 +64,7 @@
       "propagate": false
     },
     "icloud": {
-      "level": "INFO",
+      "level": "DEBUG",
       "handlers": [
         "stderr",
         "file"

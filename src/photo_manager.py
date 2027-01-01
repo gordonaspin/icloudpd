@@ -22,7 +22,7 @@ from pyicloud.exceptions import (PyiCloud2SARequiredException,
 
 import constants
 from context import Context
-from icloud.authentication import authenticate
+from icloud.authenticate import authenticate
 from database import database
 from utils.email_notifications import send_2sa_notification
 from meta_data import PhotoMetaData, AlbumMetaData
@@ -49,6 +49,11 @@ class PhotoManager():
             or self.ctx.notification_script is not None
             or not sys.stdout.isatty()
         )
+        logger.debug("smtp_username: %s", self.ctx.smtp_username)
+        logger.debug("notification_email: %s", self.ctx.notification_email)
+        logger.debug("notification_script: %s", self.ctx.notification_script)
+        logger.debug("stdout.isatty(): %s", sys.stdout.isatty())
+        logger.debug("raise_authorization_exception: %s", raise_authorization_exception)
         try:
             logger.debug("connecting to iCloudService...")
             #icloud = PyiCloudService(
