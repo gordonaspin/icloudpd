@@ -43,5 +43,5 @@ RUN rm -rf /tmp/${PROJECT}
 # Set the TZ, change user to docker, define entrypoint
 ENV TZ=${TZ}
 USER docker
-ENTRYPOINT [ "icloudpd", "-d", "/drive", "--cookie-directory", "/cookies" ]
+ENTRYPOINT [ "icloudpd", "-d", "/photos", "--cookie-directory", "/cookies" ]
 
